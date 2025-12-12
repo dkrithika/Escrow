@@ -9,3 +9,6 @@
 8. The seller receives payment only after the buyer confirms the successful delivery.
 9. If conditions arent met,the buyer can request a refund through a secured flow.
 10. This escrow system removes intermediaries,reduces fraud risk, and ensures fair transactions
+
+
+Author - Krithika Damshala
